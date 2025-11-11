@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "paleworld",
+  "name": "Pale World",
+  "version": "${version}",
+  "authors": ["VesMaybeVesper"],
+  "contact": {
+    "sources": "",
+    "issues": ""
+  },
+  "description": "It's the Creaking's world, we just live in it.",
+  "icon": "assets/icon.png",
+  "license": "ARR",
+  "environment": "*",
+  "accessWidener": "paleworld.accesswidener",
+  "entrypoints": {
+    "main": [
+      "dev.vesper.paleworld.fabric.FabricEntrypoint"
+    ],
+    "client": [
+      "dev.vesper.paleworld.fabric.FabricClientEntrypoint"
+    ],
+    "fabric-datagen": [
+      "dev.vesper.paleworld.fabric.datagen.FabricDataGeneratorEntrypoint"
+    ]
+  },
+  "mixins": [
+    "paleworld.mixins.json"
+  ],
+  "depends": {
+    "fabric-api": "*"
+  }
+}
